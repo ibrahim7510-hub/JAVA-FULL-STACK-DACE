@@ -1,0 +1,42 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "TargetTwoSum",
+            "request": "launch",
+            "mainClass": "TargetTwoSum",
+            "projectName": "Day 4_f81bbfd0"
+        },
+        {
+            "type": "java",
+            "name": "GetSingleElement",
+            "request": "launch",
+            "mainClass": "GetSingleElement",
+            "projectName": "Day 4_f81bbfd0"
+        },
+        {
+            "type": "java",
+            "name": "MissingNumber",
+            "request": "launch",
+            "mainClass": "MissingNumber",
+            "projectName": "Day 4_f81bbfd0"
+        },
+        {
+            "type": "java",
+            "name": "SortZeroOneTwo",
+            "request": "launch",
+            "mainClass": "SortZeroOneTwo",
+            "projectName": "Day 4_f81bbfd0"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
